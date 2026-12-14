@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>从贸易专长到智能组织 · AI 组织转型高管交流（手机版）</title>
+<style>
+:root{--navy:#071C3D;--navy2:#0B2B5E;--ink:#0E2A52;--muted:#5A7196;--faint:#8FA3C2;--blue:#1D5BFF;--blue2:#3B82F6;--sky:#4FC3F7;--ice:#EAF2FF;--bg:#F4F8FF;--line:#D8E4F8;--ease:cubic-bezier(.16,1,.3,1)}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+/* header */
+#hd{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+#hd .in{max-width:760px;margin:0 auto;padding:10px 18px 8px;display:flex;align-items:center;gap:10px}
+#hd .dot{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--sky));box-shadow:0 0 10px rgba(29,91,255,.5);flex-shrink:0}
+#hd .t{font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--navy2);white-space:nowrap}
+#hd .sec{margin-left:auto;font-size:11px;color:var(--faint);letter-spacing:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:44vw}
+#pbar{height:2.5px;background:linear-gradient(90deg,var(--blue),var(--sky));width:0;transition:width .2s linear}
+#chips{position:sticky;top:41px;z-index:49;background:rgba(244,248,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#chips::-webkit-scrollbar{display:none}
+#chips .in{display:inline-flex;gap:8px;padding:9px 18px}
+#chips a{display:inline-block;font-size:12px;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;transition:.25s}
+#chips a.on{background:linear-gradient(120deg,var(--blue),#3E7BFF);color:#fff;border-color:transparent}
+/* hero */
+.hero{background:linear-gradient(150deg,#061834,#0A2A5C 55%,#0D3B7A);color:#fff;padding:52px 0 44px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(79,195,247,.35),transparent 70%);top:-120px;right:-100px;filter:blur(30px)}
+.hero::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:1px dashed rgba(127,208,255,.35);bottom:-130px;left:-80px;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .kick{font-size:11px;letter-spacing:.34em;color:var(--sky);font-weight:700;margin-bottom:18px}
+.hero h1{font-size:34px;line-height:1.3;font-weight:800}
+.hero h1 span{background:linear-gradient(92deg,#7FD0FF,#BBD4FF,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin-top:16px;font-size:14px;line-height:1.85;color:#A9C3E8}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hero .chips i{font-style:normal;font-size:11.5px;color:#DCE8FA;border:1px solid rgba(169,195,232,.35);background:rgba(255,255,255,.07);border-radius:999px;padding:6px 13px;display:inline-flex;align-items:center;gap:7px}
+.hero .chips i::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sky);box-shadow:0 0 8px var(--sky)}
+/* sections */
+section{padding:40px 0 8px;scroll-margin-top:86px}
+.eyebrow{font-size:11px;letter-spacing:.28em;font-weight:700;color:var(--blue);margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:2px;background:linear-gradient(90deg,var(--blue),var(--sky));border-radius:2px}
+h2.st{font-size:23px;line-height:1.4;font-weight:800;color:var(--navy)}
+h2.st em{font-style:normal;background:linear-gradient(92deg,var(--blue),var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:13px;color:var(--muted);line-height:1.8;margin-top:10px}
+.quote{border-left:3px solid var(--blue);background:linear-gradient(90deg,var(--ice),transparent);padding:13px 16px;border-radius:0 12px 12px 0;font-size:13px;line-height:1.8;color:var(--navy2);font-weight:500;margin:18px 0 10px}
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);filter:blur(6px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+.rv.in{opacity:1;transform:none;filter:none}
+/* cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px;box-shadow:0 12px 34px -18px rgba(11,43,94,.18)}
+.card .ic{font-size:22px;margin-bottom:10px}
+.card h4{font-size:16px;color:var(--navy);margin-bottom:8px}
+.card p{font-size:12.8px;color:var(--muted);line-height:1.75}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;color:var(--blue);background:var(--ice);border:1px solid #CFE0FB;border-radius:999px;padding:3px 10px;margin-top:10px}
+/* stages / tabs */
+.tabs{display:flex;gap:8px;overflow-x:auto;white-space:nowrap;padding:14px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex-shrink:0;font-size:12.5px;font-weight:700;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;transition:.3s}
+.tabs button.on{background:linear-gradient(120deg,var(--blue),#3E7BFF);color:#fff;border-color:transparent;box-shadow:0 10px 22px -10px rgba(29,91,255,.5)}
+.panel{display:none}
+.panel.on{display:block}
+.sd-col{margin-top:12px}
+.sd-col h6{font-size:11px;letter-spacing:.18em;color:var(--faint);margin-bottom:8px}
+.sd-col li{list-style:none;font-size:12.8px;line-height:1.7;color:var(--ink);padding-left:16px;position:relative;margin-bottom:6px}
+.sd-col li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:2px;background:linear-gradient(135deg,var(--blue),var(--sky))}
+/* compare rows */
+.cmprow{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px}
+.cmprow .dim{font-size:11px;letter-spacing:.16em;color:var(--faint);font-weight:700;margin-bottom:8px}
+.cmprow .old{font-size:12.5px;color:var(--muted);line-height:1.65;padding-left:14px;position:relative}
+.cmprow .old::before{content:"旧";position:absolute;left:0;top:1px;font-size:9px;color:#B91C1C;background:#FEECEC;border-radius:4px;padding:1px 3px}
+.cmprow .new{font-size:12.8px;color:var(--navy2);line-height:1.7;margin-top:8px;padding-left:14px;position:relative;font-weight:500}
+.cmprow .new::before{content:"新";position:absolute;left:0;top:1px;font-size:9px;color:#fff;background:linear-gradient(135deg,var(--blue),var(--sky));border-radius:4px;padding:1px 3px}
+.cmprow .new b{color:var(--blue)}
+/* capability list */
+.cap{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px}
+.cap .ci{font-size:20px;flex-shrink:0}
+.cap h5{font-size:14px;color:var(--navy);margin-bottom:4px}
+.cap p{font-size:12px;color:var(--muted);line-height:1.65}
+.secchip{background:linear-gradient(135deg,#F0F6FF,#fff);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-top:10px;font-size:12px;color:var(--navy2);line-height:1.65}
+.secchip b{display:block;color:var(--blue);font-size:12.5px;margin-bottom:3px}
+/* case cards */
+.groupt{display:flex;align-items:center;gap:10px;margin:26px 0 4px;font-size:15px;font-weight:800;color:var(--navy)}
+.groupt .gi{font-size:18px}
+.groupt .gn{margin-left:auto;font-size:10.5px;color:var(--sky);background:rgba(79,195,247,.12);border:1px solid rgba(79,195,247,.35);border-radius:999px;padding:3px 10px;font-weight:700}
+.case{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px;box-shadow:0 12px 34px -18px rgba(11,43,94,.18)}
+.case .cwho{font-size:10.5px;letter-spacing:.16em;color:var(--blue);font-weight:800;margin-bottom:7px}
+.case h3{font-size:16px;line-height:1.5;color:var(--navy);margin-bottom:12px}
+.case h4{font-size:14.5px;line-height:1.5;color:var(--navy);margin-bottom:8px}
+.case .desc{font-size:12.3px;color:var(--muted);line-height:1.7}
+.media{position:relative;border-radius:12px;overflow:hidden;background:#0B2B5E;aspect-ratio:16/9;cursor:pointer;margin-bottom:12px}
+.media img{width:100%;height:100%;object-fit:cover}
+.media video{width:100%;height:100%;object-fit:contain;background:#000}
+.media .playbtn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.93);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:16px;padding-left:3px;box-shadow:0 8px 24px -6px rgba(0,0,0,.45)}
+.media .mlab{position:absolute;left:10px;bottom:8px;font-size:10px;color:#fff;letter-spacing:.08em;background:rgba(7,28,61,.66);border-radius:999px;padding:3px 10px}
+.media.playing .playbtn,.media.playing .mlab{display:none}
+.ba{display:flex;flex-direction:column;gap:10px}
+.ba .b,.ba .a{border-radius:12px;padding:12px 14px}
+.ba .b{background:#FFF7F5;border:1px solid #F6DDD8}
+.ba .a{background:#F0FAF4;border:1px solid #CDEBD8}
+.ba b{display:block;font-size:10.5px;letter-spacing:.16em;margin-bottom:7px}
+.ba .b b{color:#C2410C}.ba .a b{color:#15803D}
+.ba li{list-style:none;font-size:12.3px;line-height:1.68;color:var(--ink);padding-left:17px;position:relative;margin-bottom:5px}
+.ba .b li::before{content:"✕";position:absolute;left:0;color:#E5484D;font-size:10px;top:2px}
+.ba .a li::before{content:"✓";position:absolute;left:0;color:#16A34A;font-size:11px;top:2px}
+.map{font-size:11.8px;color:var(--faint);line-height:1.7;margin-top:11px;border-top:1px dashed var(--line);padding-top:9px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.flow span{font-size:10.5px;font-weight:700;color:var(--navy2);background:var(--ice);border:1px solid #CFE0FB;border-radius:999px;padding:4px 10px}
+.flow i{font-style:normal;color:#B9D0F5;align-self:center;font-size:11px}
+/* biz */
+.bizcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px;margin-top:12px}
+.bizcard h5{font-size:14.5px;color:var(--navy);margin-bottom:7px;display:flex;gap:8px;align-items:center}
+.bizcard .what{font-size:12.3px;color:var(--ink);line-height:1.72}
+.bizcard .ref{font-size:11px;color:var(--faint);margin-top:8px;border-top:1px dashed var(--line);padding-top:7px;line-height:1.6}
+.bizcard .ref b{color:var(--blue)}
+.biznote{font-size:12px;color:var(--muted);background:var(--ice);border-radius:12px;padding:11px 14px;line-height:1.7;margin-top:14px}
+/* roadmap */
+.phase{position:relative;padding:0 0 22px 26px;border-left:2px solid #CFE0FB;margin-left:8px}
+.phase:last-child{border-left-color:transparent;padding-bottom:4px}
+.phase::before{content:"";position:absolute;left:-8px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;border:3.5px solid var(--blue);box-shadow:0 0 0 4px rgba(29,91,255,.14)}
+.phase .pw{font-size:11px;letter-spacing:.18em;color:var(--blue);font-weight:800;margin-bottom:6px}
+.phase h4{font-size:16px;color:var(--navy);margin-bottom:9px}
+.phase li{list-style:none;font-size:12.5px;color:var(--ink);line-height:1.7;padding-left:16px;position:relative;margin-bottom:6px}
+.phase li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--sky)}
+.pcheck{background:var(--ice);border:1px solid #CFE0FB;border-radius:12px;padding:10px 14px;font-size:11.8px;color:var(--navy2);line-height:1.7;margin-top:10px}
+.pcheck b{color:var(--blue)}
+/* governance */
+.blayer{border-radius:12px;padding:12px 16px;font-size:12.5px;line-height:1.7;margin-top:9px}
+.blayer.human{background:linear-gradient(120deg,var(--navy2),#12459E);color:#fff}
+.blayer.ai{background:linear-gradient(120deg,var(--ice),#DCEBFF);color:var(--navy2);border:1px dashed #9DBDF5}
+.blayer b{display:block;font-size:10.5px;letter-spacing:.18em;margin-bottom:4px;opacity:.75}
+.qi{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:10px}
+.qi .qn{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:14px}
+.qi h5{font-size:13.5px;color:var(--navy);margin-bottom:3px}
+.qi p{font-size:11.8px;color:var(--muted);line-height:1.65}
+/* industry */
+.ind{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px}
+.ind h4{font-size:14px;color:var(--navy);margin-bottom:7px;display:flex;gap:8px;align-items:center}
+.ind p{font-size:12px;color:var(--muted);line-height:1.7}
+.ind .nums{display:flex;gap:16px;flex-wrap:wrap;margin-top:9px}
+.ind .nums .n{font-size:15px;font-weight:800;color:var(--blue)}
+.ind .nums .l{font-size:10px;color:var(--faint);margin-top:1px}
+.phgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.ph{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#0B2B5E;cursor:pointer;border:1px solid var(--line)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .tcap{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 6px;font-size:10px;color:#fff;background:linear-gradient(180deg,transparent,rgba(7,28,61,.85))}
+/* closing */
+.close{background:linear-gradient(150deg,#061834,#0A2A5C 55%,#0D3B7A);color:#fff;padding:44px 0 40px;margin-top:40px}
+.close .cq{border:1px solid rgba(169,195,232,.3);background:rgba(255,255,255,.06);border-radius:16px;padding:20px;margin-top:14px}
+.close .qn{font-size:10.5px;letter-spacing:.26em;color:var(--sky);font-weight:800;margin-bottom:10px}
+.close h4{font-size:17px;line-height:1.6;margin-bottom:8px}
+.close p{font-size:12.5px;color:#A9C3E8;line-height:1.8}
+.close .thx{font-size:18px;font-weight:800;margin-top:28px;line-height:1.6}
+footer{padding:22px 0 46px;font-size:10.5px;color:var(--faint);line-height:1.8;text-align:center}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:90;background:rgba(4,14,32,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}
+#lb.open{display:flex}
+#lb img{max-width:100%;max-height:76vh;border-radius:12px}
+#lb .cap{color:#BBD4FF;font-size:12px;margin-top:14px;text-align:center;line-height:1.7}
+#lb .x{position:absolute;top:14px;right:16px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(169,195,232,.4);background:rgba(255,255,255,.1);color:#fff;font-size:18px}
+@media (min-width:761px){.ba{flex-direction:row}.ba .b,.ba .a{flex:1}}
+</style>
+</head>
+<body>
+<div id="hd"><div class="in"><span class="dot"></span><span class="t">AI 组织转型 · 高管交流</span><span class="sec" id="hdSec">开场</span></div><div id="pbar"></div></div>
+<nav id="chips"><div class="in">
+<a href="#s1">为什么是现在</a><a href="#s2">三个台阶</a><a href="#s3">工具之别</a><a href="#s4">千问办公</a><a href="#s5">真实案例</a><a href="#s6">场景蓝图</a><a href="#s7">90 天路线</a><a href="#s8">治理与安全</a><a href="#s9">行业实践</a><a href="#s10">结语</a>
+</div></nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kick">EXECUTIVE BRIEFING · AI TRANSFORMATION</div>
+    <h1>从贸易专长<br>到<span>智能组织</span></h1>
+    <p>AI 时代的供应链企业组织转型 —— 以真实企业案例为镜，共同探讨橡胶供应链与多元贸易业务的智能化路径。案例实录与成果可点按播放查验。</p>
+    <div class="chips"><i>真实企业案例 20+</i><i>案例实录内置</i><i>90 天落地路线</i><i>高管视角 · 案例交流</i></div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<section id="s1" data-name="壹 · 为什么是现在">
+  <div class="eyebrow rv">PART 01 · 判断</div>
+  <h2 class="st rv">贸易与供应链企业的日常，<em>恰好落在 AI 的能力射程内</em></h2>
+  <p class="sub rv">回到业务本身：贸易企业的日常，恰好由四类 AI 最擅长的工作构成。</p>
+  <div class="card rv"><div class="ic">📄</div><h4>单证密集</h4><p>信用证、合同、发票、装箱单、提单……一笔业务十几份文件，格式核对与交叉校验占据大量人力，错一个字母就可能被银行退单。</p><span class="tag">AI 强项：读取 · 比对 · 生成</span></div>
+  <div class="card rv"><div class="ic">📊</div><h4>数据密集</h4><p>行情、库存、汇率、运费、客户账期分散在多个系统与表格里。数据本身就在，缺的是把它们实时拼成一张经营视图的能力。</p><span class="tag">AI 强项：归集 · 分析 · 可视化</span></div>
+  <div class="card rv"><div class="ic">⏱️</div><h4>时效敏感</h4><p>船期、交单期、期货窗口、采购报价都以小时计。谁先拿到整理好的信息，谁就先做出正确决策。</p><span class="tag">AI 强项：7×24 盯守 · 主动推送</span></div>
+  <div class="card rv"><div class="ic">🧠</div><h4>经验依赖</h4><p>老业务员的客户判断、老单证员的审单经验、老交易员的盘感都在个人脑子里。人一走能力就流失；AI 可以把经验沉淀为组织资产。</p><span class="tag">AI 强项：知识沉淀 · 流程固化</span></div>
+  <div class="quote rv">我们的判断：AI 转型不必从「高大上」的场景开始。<b>单证、数据、时效、经验</b>——贸易企业最日常的四件事，就是投入产出比最高的起点。</div>
+</section>
+
+<section id="s2" data-name="壹 · 三个台阶">
+  <div class="eyebrow rv">PART 01 · 路径</div>
+  <h2 class="st rv">AI 组织转型的<em>三个台阶</em></h2>
+  <p class="sub rv">多数企业停在第一台阶。真正的经营收益，发生在第二、第三台阶。</p>
+  <div class="tabs rv" id="stageTabs"><button class="on" data-s="0">① 个人提效</button><button data-s="1">② 流程自动化</button><button data-s="2">③ 组织智能</button></div>
+  <div class="card rv" id="stagePanel"></div>
+  <div class="quote rv">「个人节省了时间，不等于企业获得了经营收益。下一代 AI 必须进入业务、与人协作、主动推进。」—— 千问办公 2.0 发布博客</div>
+</section>
+
+<section id="s3" data-name="贰 · 工具之别">
+  <div class="eyebrow rv">PART 02 · 形态之别</div>
+  <h2 class="st rv">AI 桌面办公工具与聊天工具，<em>差在「把活干完」</em></h2>
+  <p class="sub rv">差别不在模型，在工作方式。以千问办公为例对照：</p>
+  <div class="cmprow rv"><div class="dim">工作方式</div><div class="old">回答问题，给建议</div><div class="new"><b>拆解任务并执行</b>，多步骤复杂任务一次交办</div></div>
+  <div class="cmprow rv"><div class="dim">产出形态</div><div class="old">以文字为主，人工复制粘贴</div><div class="new">直接交付 <b>Word / Excel / PPT / 网页 / 报告 / 图片视频</b>，生成即可用</div></div>
+  <div class="cmprow rv"><div class="dim">与系统的关系</div><div class="old">孤立于业务系统之外</div><div class="new">操作本地文件、浏览器与办公软件，<b>连接钉钉等业务系统</b>直接执行</div></div>
+  <div class="cmprow rv"><div class="dim">时间维度</div><div class="old">人问一次，答一次</div><div class="new"><b>定时 + 事件双引擎</b>：到点自动跑、业务变化自动触发，云端关机照跑</div></div>
+  <div class="cmprow rv"><div class="dim">能力沉淀</div><div class="old">每次从零交代，难以复用</div><div class="new">技能、记忆、协作空间把一次操作变成<b>可复用的组织流程</b></div></div>
+  <div class="quote rv">对管理层的含义：引入的不再是一个「问答账号」，而是一批<b>可配置、可审计、可复用的数字劳动力</b>。</div>
+</section>
+
+<section id="s4" data-name="贰 · 千问办公">
+  <div class="eyebrow rv">PART 02 · 参照示例</div>
+  <h2 class="st rv">以千问办公为例：<em>五项团队级能力</em></h2>
+  <p class="sub rv">阿里巴巴推出的一站式 AI 办公平台，2026 年 11 月发布 2.0「Team Agent」。此处作为市面同类产品的参照示例。</p>
+  <div class="cap rv"><div class="ci">📦</div><div><h5>全链路交付</h5><p>文档、表格、演示、网页、报告、多媒体，25 项能力一句话交付，产物可继续编辑</p></div></div>
+  <div class="cap rv"><div class="ci">👥</div><div><h5>协作空间</h5><p>数字员工进群协作，关联群聊、会议记录、表格文档，团队共享同一上下文</p></div></div>
+  <div class="cap rv"><div class="ci">✏️</div><div><h5>人机共创</h5><p>圈选内容直接下指令，AI 在原产物上原位修改，检查与定稿始终留给人</p></div></div>
+  <div class="cap rv"><div class="ci">⚡</div><div><h5>自动任务</h5><p>定时 + 事件触发双引擎，业务变化自动启动工作，云端 7×24 运行</p></div></div>
+  <div class="cap rv"><div class="ci">☁️</div><div><h5>端云一体</h5><p>桌面、网页、手机、钉钉多端同步；手机可远程指挥电脑继续任务</p></div></div>
+  <div class="secchip rv"><b>企业级管控</b>统一账号席位、用量限额、日志审计、SSO 单点登录</div>
+  <div class="secchip rv"><b>部署可选</b>公有云开箱即用；旗舰版支持 VPC 专有网络与私网连接，数据不出企业网络</div>
+  <div class="secchip rv"><b>权威认证</b>ISO 27001 / 27018 / 27017 等多项信息安全与隐私认证</div>
+  <div class="secchip rv"><b>生态开放</b>技能市场、专家套件、连接器，企业可统一下发专属能力</div>
+</section>
+<section id="s5" data-name="叁 · 真实案例">
+  <div class="eyebrow rv">PART 03 · 真实案例</div>
+  <h2 class="st rv">从<em>离你们业务最近</em>的地方看起</h2>
+  <p class="sub rv">全部为真实企业或真实岗位的落地实践。封面点按即播放实录；交流中关注三个问题：原来痛在哪？AI 接管了哪一段？人还握着哪些决定权？</p>
+
+  <div class="groupt rv"><span class="gi">🚢</span>贸易单证与商机<span class="gn">与贵司业态最接近</span></div>
+  <article class="case rv">
+    <div class="cwho">CASE A1 · 贸易单证</div>
+    <h3>浙江凯航物产：信用证单证，从「人来回翻」到「一条龙自动跑」</h3>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/kb/1-LC-e80f9c34-23948097.mp4"><img loading="lazy" src="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/images/kb/kaihang-lc-documents-20261127-cover-v2-2b025869-91056.webp" alt="凯航LC单证实录封面"><span class="playbtn">▶</span><span class="mlab">案例实录 · 点按播放</span></div>
+    <div class="ba">
+      <div class="b"><b>原来的样子</b><ul><li>信用证一个字母、日期或金额写错，就可能被银行退单</li><li>单证员在信用证、合同、共享文件夹、公司系统间来回切换</li><li>一笔一笔人工核对、制单、填系统，耗时且易错</li></ul></div>
+      <div class="a"><b>现在的样子</b><ul><li>按时读取新信用证，自动匹配合同、核对一致性、识别难做到的条款</li><li>自动生成检查报告与修改建议，记入业务表格</li><li>批量制发票装箱单，跨文件复核后再填交单申请</li></ul></div>
+    </div>
+    <div class="flow"><span>定时收证</span><i>→</i><span>合同核对</span><i>→</i><span>批量制单</span><i>→</i><span>交叉复核</span><i>→</i><span>交单申请</span></div>
+    <p class="map">与贵司的对照：进口天然橡胶 / 合成橡胶信用证结算、转口贸易单证、进出口代理，同属「多文件交叉核对 + 系统录入」密集型流程。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">CASE A2 · 贸易合同</div>
+    <h3>浙江凯航物产：群里三行报单，合同草稿自动生成</h3>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/kb/4-087c339f-6183797.mp4"><img loading="lazy" src="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/images/kb/kaihang-trade-contract-20261127-cover-v2-95f20216-29852.webp" alt="凯航合同制单实录封面"><span class="playbtn">▶</span><span class="mlab">案例实录 · 点按播放</span></div>
+    <div class="ba">
+      <div class="b"><b>原来的样子</b><ul><li>群里报单后，内勤把同样信息手工填进合同和公司系统</li><li>来回复制费时，要素容易填错；重复提交靠人眼把关</li></ul></div>
+      <div class="a"><b>现在的样子</b><ul><li>保留原报单习惯，AI 整理客户、商品、数量、价格、付款时间</li><li>说法不清先请业务员确认，不自己猜</li><li>自动选模板算金额保证金生成合同；查重后存系统草稿，<b>审批权在人</b></li></ul></div>
+    </div>
+    <p class="map">启示：AI 没有改变任何人的工作习惯，只是接走了「复制粘贴 + 手工制单」——从既有习惯里长出自动化，阻力最小。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">CASE A3 · 商机情报</div>
+    <h3>中建七局建设发展：人工翻公告，变成自动运行的情报流水线</h3>
+    <div class="media" data-v="https://learn.qwenwork.cn/api/case-media/download?file=cscec-marketing-enterprise-20261118.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/cases/cscec-marketing-enterprise-20261118-static.webp" alt="中建情报流水线实录封面"><span class="playbtn">▶</span><span class="mlab">案例实录 · 点按播放</span></div>
+    <div class="ba">
+      <div class="b"><b>原来的样子</b><ul><li>各地交易平台公告写法各异，营销人员逐页翻找</li><li>几十页招标附件里人工找控制价、标段、业主</li></ul></div>
+      <div class="a"><b>现在的样子</b><ul><li>5 个地区平台、9 项定时任务自动采集五类公告并筛选</li><li>关键信息入 14 张 AI 表格；拿不准的标记留人核对</li><li>按负责区域推送清单与原文链接</li></ul></div>
+    </div>
+    <p class="map">与贵司的对照：产地报价、船期运价、轮胎厂招标、产区天气政策、水果产区行情，都可建成「收集→筛选→入库→推送负责人」的情报线。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">同组延伸 · 跨境选品</div>
+    <h4>一张爆款图 → 含专利风控与 120 天打法的选品报告</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/j3xJvW3I7H.mp4"><img loading="lazy" src="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/images/site-assets/covers2/j3xJvW3I7H-poster2.webp" alt="跨境选品报告封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">六项 KPI、风险矩阵、专利红线一次算完；来源日期明确、未核验项标注。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">同组延伸 · 园区官网</div>
+    <h4>运河物流园：一句话做成能点开逛的导览官网</h4>
+    <div class="media" data-v="https://learn.qwenwork.cn/api/case-media/download?file=chenggang-logistics-20261118.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/cases/chenggang-logistics-20261118-static.webp" alt="物流园官网封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">等距地图、四大作业区子页、入园咨询一键生成草稿——招商答疑收进一张地图。</p>
+  </article>
+
+  <div class="groupt rv"><span class="gi">📈</span>行情 · 投研 · 尽调<span class="gn">对应期货与金融板块</span></div>
+  <article class="case rv">
+    <div class="cwho">金融交易员</div>
+    <h4>股票、加密、外汇同屏的行情看板</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/multi-market-dashboard.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/case43.webp" alt="行情看板封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">K 线、热力图、盈亏实时联动。对照贵司：沪胶 / 20 号胶 / 外盘与持仓盈亏同屏盯守。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">个人投资者</div>
+    <h4>专业交易终端风格的 A 股实时看板</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/a-share-dashboard.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/isdYiZYgNQ-site.webp" alt="A股看板封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">业务人员自己就能表达需求、当天见成品。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">金融投研</div>
+    <h4>含估值通道与风险提示的个股研报</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/investment-analysis-report.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/case58.webp" alt="个股研报封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">可迁移：橡胶产业链上市公司跟踪、轮胎客户信用与经营研究。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">尽调律师</div>
+    <h4>一个公司名 → 九维度尽调报告 + 股权图</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/case-corporate-due-diligence.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/cover-mirrors/case62-20261103.webp" alt="尽调报告封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">主体锁定、缺项不编造。可迁移：新交易对手准入、海外矿山与基地投资前核查。</p>
+  </article>
+  <div class="biznote rv">边界：AI 做信息归集、分析与呈现；交易指令、套保决策与资金操作，始终由持牌岗位与授权人执行。</div>
+
+  <div class="groupt rv"><span class="gi">🎛️</span>经营驾驶舱<span class="gn">给高层一双实时眼睛</span></div>
+  <article class="case rv">
+    <div class="cwho">CASE C · 财务总监</div>
+    <h3>五套系统百万行数据，变成能点到单条异常的驾驶舱</h3>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/group-business-cockpit.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/case50.webp" alt="经营驾驶舱封面"><span class="playbtn">▶</span><span class="mlab">案例实录 · 点按播放</span></div>
+    <div class="ba">
+      <div class="b"><b>原来的样子</b><ul><li>五套系统各自导出，月报靠人工拼表，数字滞后口径不一</li><li>看到异常总额，追不到是哪一笔业务</li></ul></div>
+      <div class="a"><b>现在的样子</b><ul><li>指标逐层下钻到单条异常记录；数据断点自动预警</li><li>高层会议直接投屏，讨论从「数对不对」变「怎么办」</li></ul></div>
+    </div>
+    <p class="map">与贵司的对照：采购成本、库存周转、转口毛利、期货敞口、水果损耗——多板块一块屏看清、一条异常追到底。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">同组延伸 · 经营体检</div>
+    <h4>四平台健康度可比、预算加哪算得清的体检报告</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/multi-platform-operations-report.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/case60.webp" alt="经营体检报告封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+  </article>
+  <article class="case rv">
+    <div class="cwho">同组延伸 · Excel 看板</div>
+    <h4>改底部数据全表自动联动，不改变用 Excel 的习惯</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/OhQVtV0AHc.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/OhQVtV0AHc-sheet.webp" alt="Excel看板封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">8 个 KPI、11 张联动图表；成果为可编辑 Excel 文件。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">同组延伸 · 经营大屏</div>
+    <h4>实时 GMV 经营大屏，可直接用于企业大屏与汇报</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/S7VuzWIp3a.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/S7VuzWIp3a-site.webp" alt="经营大屏封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+  </article>
+
+  <div class="groupt rv"><span class="gi">🏢</span>组织协同与职能后台<span class="gn">回报最容易算清</span></div>
+  <article class="case rv">
+    <div class="cwho">CASE D · 银泰百货</div>
+    <h3>61 家门店：不改群聊习惯，总部与门店共用一个工作入口</h3>
+    <div class="media" data-v="https://learn.qwenwork.cn/api/case-media/download?file=intime-collaboration-enterprise-20261118.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/cases/intime-collaboration-enterprise-20261118-static.webp?v=todo-frame169" alt="银泰协作空间封面"><span class="playbtn">▶</span><span class="mlab">案例实录 · 点按播放</span></div>
+    <div class="ba">
+      <div class="b"><b>原来的样子</b><ul><li>60+ 门店、200+ 人、年成交超 2 亿；一张券约 50 项信息要确认</li><li>总部翻群反复确认再填表；门店翻历史消息找政策</li></ul></div>
+      <div class="a"><b>现在的样子</b><ul><li>协作空间关联 60+ 门店群与卡券表格，原群不合并、习惯不变</li><li>总部直查进度卡点；门店随时查最新要求；6000+ 卡券安排共同入口</li></ul></div>
+    </div>
+  </article>
+  <article class="case rv">
+    <div class="cwho">金财数科</div>
+    <h4>一处变更，关联资料同步更新、改动标红、全程留痕</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/kb/3-c6983216-5939909.mp4"><img loading="lazy" src="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/images/kb/jincai-project-collaboration-20261127-cover-v2-79bb933f-61378.webp" alt="跨表同步封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">多份资料修改几小时→一分钟；定稿 1–2 天→半天；团队测算效率提升近 50%。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">项目经理</div>
+    <h4>群消息 → 督办闭环：分配、催办、转派到验收留痕</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/task-supervision-system.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/case56.webp" alt="督办系统封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+  </article>
+  <article class="case rv">
+    <div class="cwho">浙江大东鞋业</div>
+    <h3>绩效核算：报表导出 8 小时 → 10 分钟</h3>
+    <div class="media" data-v="https://mdxx838p.qwenwork.host/assets/cases/dadong-performance-20261106.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/cases/dadong-performance-20261106.webp" alt="绩效核算封面"><span class="playbtn">▶</span><span class="mlab">案例实录 · 点按播放</span></div>
+    <p class="desc">每月 31 张表 10 张截图、7–8 人干 7 天；AI 自动收集归档按方案计算，缺数据标注不补全，HR 逐层复核后推送。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">中建七局交通</div>
+    <h4>考勤工资一体化：每天 7:30 自动同步、异常自动提醒</h4>
+    <div class="media" data-v="https://mdxx838p.qwenwork.host/assets/cases/cscec-labor-20261106.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/cases/cscec-labor-20261106.webp" alt="考勤工资封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">已沉淀 1000+ 人员档案、10000+ 考勤记录，分级权限各看各的。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">北控水务</div>
+    <h4>行政 AI 工作台：证照到期、预算超批复自动标出</h4>
+    <div class="media" data-v="https://mdxx838p.qwenwork.host/assets/cases/bewg-admin-20261106.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/cases/bewg-admin-20261106.webp" alt="行政工作台封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+    <p class="desc">物资领用「说一句话」生成预填表单，确认后提交。</p>
+  </article>
+  <article class="case rv">
+    <div class="cwho">人力资源总监</div>
+    <h4>九宫格人才地图：绩效 × 潜力全员盘点</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/WM9M2RnhFC.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/WM9M2RnhFC-site.webp" alt="人才地图封面"><span class="playbtn">▶</span><span class="mlab">实录</span></div>
+  </article>
+  <article class="case rv">
+    <div class="cwho">财务两条流水线</div>
+    <h4>报销发票自动配对 · 订单批量开票逐单回传</h4>
+    <div class="media" data-v="https://yunqi-qwenwork.oss-cn-hangzhou.aliyuncs.com/shared-media/videos/supabase-migration/case-videos/videos/travel-reimburse-helper.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/covers2/case49.webp" alt="报销助手封面"><span class="playbtn">▶</span><span class="mlab">实录 · 报销助手</span></div>
+    <div class="media" data-v="https://mdxx838p.qwenwork.host/assets/cases/tmall-order-invoicing-original-20261028.mp4"><img loading="lazy" src="https://learn.qwenwork.cn/assets/cases/tmall-order-invoicing-original-20261028.webp" alt="批量开票封面"><span class="playbtn">▶</span><span class="mlab">实录 · 批量开票</span></div>
+  </article>
+</section>
+
+<section id="s6" data-name="肆 · 场景蓝图">
+  <div class="eyebrow rv">PART 04 · 场景蓝图</div>
+  <h2 class="st rv">把案例放回<em>贵司的业务版图</em></h2>
+  <p class="sub rv">依据贵司业务结构推演的候选场景（非已落地项目），每条标注可对照的真实案例。</p>
+  <div class="tabs rv" id="bizTabs"><button class="on" data-b="0">🌳 橡胶主业</button><button data-b="1">📈 期货金融</button><button data-b="2">⛏️ 多元板块</button><button data-b="3">🏛️ 组织管理</button></div>
+  <div class="panel on" data-bp="0">
+    <div class="bizcard rv"><h5>📄 进出口单证流水线</h5><div class="what">信用证 / 合同 / 发票 / 装箱单自动核对与批量制单，交单前交叉复核，异常留人确认。</div><div class="ref">对照：<b>凯航物产 · LC 单证先锋</b></div></div>
+    <div class="bizcard rv"><h5>💬 群报单 → 合同草稿</h5><div class="what">照旧群里报单，AI 整理要素、缺漏先问、自动生成合同与台账，审批权在人。</div><div class="ref">对照：<b>凯航物产 · 制单小助手</b></div></div>
+    <div class="bizcard rv"><h5>📡 采购与行情情报线</h5><div class="what">产地报价、船期运价、轮胎厂招标、产区天气政策，定时采集筛选按负责人推送。</div><div class="ref">对照：<b>中建七局 · 情报流水线</b></div></div>
+    <div class="biznote rv">起步建议：单证与合同「错误代价高、规则明确、数据现成」，最适合第一批试点。</div>
+  </div>
+  <div class="panel" data-bp="1">
+    <div class="bizcard rv"><h5>🖥️ 套保持仓驾驶舱</h5><div class="what">沪胶 / 20 号胶 / 外盘、现货敞口与期货持仓同屏，盈亏基差实时联动，异常自动提醒。</div><div class="ref">对照：<b>交易员行情看板 · A 股实时终端</b></div></div>
+    <div class="bizcard rv"><h5>📰 每日投研晨报</h5><div class="what">定时汇总隔夜外盘、产区动态、轮胎开工与库存，晨报推送管理层与交易团队。</div><div class="ref">对照：<b>个股研报单页</b> + 自动任务能力</div></div>
+    <div class="bizcard rv"><h5>🔍 交易对手尽调</h5><div class="what">新合作方准入多维取证，缺项不编造，报告留痕可复核。</div><div class="ref">对照：<b>九维度尽调报告</b></div></div>
+    <div class="biznote rv">边界：下单、套保与资金操作始终由授权岗位执行——写进制度，而不是靠自觉。</div>
+  </div>
+  <div class="panel" data-bp="2">
+    <div class="bizcard rv"><h5>⛏️ 矿山与基地项目跟踪</h5><div class="what">国内外基地与矿山项目进度、证照、投入台账自动归集，到期与偏差自动预警。</div><div class="ref">对照：<b>北控水务行政工作台 · 督办闭环</b></div></div>
+    <div class="bizcard rv"><h5>🍍 水果供应链巡检</h5><div class="what">采购、冷链、损耗、档口价格多源集中巡检，异常分级标色。</div><div class="ref">对照：<b>熊猫吐司门店巡检中台</b>（五维健康度）</div></div>
+    <div class="bizcard rv"><h5>🌐 板块对外展示官网</h5><div class="what">园区 / 基地 / 供应链服务一句话生成可交互官网，招商答疑自助化。</div><div class="ref">对照：<b>运河物流园官网</b></div></div>
+    <div class="biznote rv">多元板块共性是「跨地域跨系统信息对齐」——先统一台账与预警，再谈深度智能化。</div>
+  </div>
+  <div class="panel" data-bp="3">
+    <div class="bizcard rv"><h5>🎛️ 集团经营驾驶舱</h5><div class="what">多板块收入毛利库存资金一块屏，下钻到单条异常，高层会议直接投屏。</div><div class="ref">对照：<b>财务总监驾驶舱</b></div></div>
+    <div class="bizcard rv"><h5>🧭 高层交办督办闭环</h5><div class="what">群里交办自动立项，分配催办验收留痕，逾期提醒效能排名。</div><div class="ref">对照：<b>督办系统 · 港口集团督查智能体</b></div></div>
+    <div class="bizcard rv"><h5>📚 知识库与经验沉淀</h5><div class="what">审单经验、客户口径、制度范本入库，提问带出处——老师傅经验变组织资产。</div><div class="ref">对照：<b>知识库问答 · 专家套件</b></div></div>
+    <div class="biznote rv">终点不是「人人会用 AI」，而是「标准、经验与流程长在系统里，人走能力不走」。</div>
+  </div>
+</section>
+
+<section id="s7" data-name="肆 · 90 天路线">
+  <div class="eyebrow rv">PART 04 · 路线</div>
+  <h2 class="st rv">90 天，从<em>两个试点场景</em>到可复制的样板</h2>
+  <p class="sub rv">不建议一上来做全公司 AI 规划。先用一个季度跑通两个场景，用真实数据决定下一步投入。</p>
+  <div class="phase rv" style="margin-top:20px"><div class="pw">第 1–2 周 · 选场景定基线</div><h4>共识与摸底</h4><ul><li>高层共识会选定 2 个高频、规则明确、数据现成的场景</li><li>记录基线：每单耗时、差错率、参与人数</li><li>明确业务负责人与验收标准</li></ul><div class="pcheck"><b>完成标志：</b>「现状数字 + 目标数字」写成一页纸</div></div>
+  <div class="phase rv"><div class="pw">第 3–6 周 · 小范围试点</div><h4>跑通与打磨</h4><ul><li>先手动跑通一次，再固化为自动任务</li><li>关键节点保留人工确认，失败必须主动报告</li><li>每周复盘，错误类型回写进规则</li></ul><div class="pcheck"><b>完成标志：</b>连续两周稳定运行，关键指标达标</div></div>
+  <div class="phase rv"><div class="pw">第 7–12 周 · 验收与扩展</div><h4>算账与复制</h4><ul><li>真实数据验收：质量、效率、使用三个数</li><li>跑通流程沉淀为技能 / 模板，配归口人</li><li>向相邻场景复制，先培训再推广</li></ul><div class="pcheck"><b>完成标志：</b>算得清回报的验收报告 + 下季度场景清单</div></div>
+  <div class="quote rv">验收只看三个数：<b>质量</b>（准确率、编造率）· <b>效率</b>（原来多久、现在多久）· <b>使用</b>（是否真有人在用）。不看演示，看实测。</div>
+</section>
+
+<section id="s8" data-name="肆 · 治理与安全">
+  <div class="eyebrow rv">PART 04 · 治理</div>
+  <h2 class="st rv">AI 转型是<em>管理工程</em>，不是采购工程</h2>
+  <div class="card rv"><h4>原则一 · 汉堡包分工法</h4><p>规则由人定、结果由人判，中间数据处理交给 AI。对外发送、写正式台账、资金与交易操作永远保留人工确认。</p>
+    <div class="blayer human"><b>人 · 上层面包</b>定标准、定口径、定权限：毛利怎么算、风险分几档，公司说了算</div>
+    <div class="blayer ai"><b>AI · 中间夹层</b>读取、核对、计算、生成、盯守、推送</div>
+    <div class="blayer human"><b>人 · 下层面包</b>复核关键项、签字定稿、承担责任；复核人不能是录入人</div>
+  </div>
+  <div class="card rv"><h4>原则二 · 签字之前过三问</h4>
+    <div class="qi"><div class="qn">1</div><div><h5>一问出处</h5><p>每个数字能否指回原文位置？标不出就是编的。</p></div></div>
+    <div class="qi"><div class="qn">2</div><div><h5>二问复算</h5><p>关键数字能否换条路径再算一遍？</p></div></div>
+    <div class="qi"><div class="qn">3</div><div><h5>三问责任</h5><p>错了谁担后果？担不起的必须有人复核留痕。</p></div></div>
+  </div>
+  <div class="quote rv">配套：每个 AI 流程指定一名<b>业务归口人</b>；没有归口人的流程，半年后一定失效。</div>
+  <div class="eyebrow rv" style="margin-top:26px">PART 04 · 安全</div>
+  <h2 class="st rv">数据安全：分清部署的是<em>「工具」还是「模型」</em></h2>
+  <div class="card rv"><div class="ic">☁️</div><h4>路线一 · 工具进专有网络</h4><p>整套平台部署在企业 VPC，数据不出企业网络；开箱即用；配套席位限额、日志审计、SSO、可信设备管控。多数企业的选择。</p></div>
+  <div class="card rv"><div class="ic">🖥️</div><h4>路线二 · 模型进自己机房</h4><p>开源大模型部署自有服务器 / 内网算力，自主运维；适合密级极高且有技术团队的场景；投入更高。两条路可组合。</p></div>
+  <div class="card rv"><div class="ic">🛡️</div><h4>无论哪条路 · 四条纪律</h4><p>最小权限（先只读）；敏感不出门（先脱敏再外发）；全程留痕（可回溯可回滚）；专人负责（数据安全负责人须是管理层成员）。</p></div>
+  <div class="quote rv">先小范围、低敏感场景试点，安全架构与试点同步设计——比「等方案完美再动手」更快也更稳。</div>
+</section>
+
+<section id="s9" data-name="伍 · 行业深度实践">
+  <div class="eyebrow rv">PART 05 · 行业深度实践（脱敏）</div>
+  <h2 class="st rv">更重的样本：AI 进现场、进风控、进调度</h2>
+  <p class="sub rv">均为已交付项目的脱敏版；附图为项目交付实景，点按可放大。</p>
+  <div class="groupt rv"><span class="gi">🚢</span>某港口集团</div>
+  <div class="ind rv"><h4>📋 督查智能体 · 管理闭环</h4><p>文件解析生成任务清单、匹配责任单位一键分派；穿透追踪逾期预警；效能排名生成督查报告。</p><div class="nums"><div><div class="n">全流程</div><div class="l">分派→追踪→考核闭环</div></div></div></div>
+  <div class="ind rv"><h4>⚡ 文件识别 + 行程助手</h4><p>拜访函自动结构化录入；自然语言生成行程方案联动接待平台。</p><div class="nums"><div><div class="n">3–5 分钟 → 10 秒</div><div class="l">单份拜访函</div></div></div></div>
+  <div class="ind rv"><h4>🚢 RPA + AI 航线数据流转</h4><p>自动采集海运航线数据、解析校验、填充内部系统，端到端无人工。</p><div class="nums"><div><div class="n">0 人工</div><div class="l">采集→校验→填充</div></div></div></div>
+  <div class="ind rv"><h4>👁️ 视觉安全 + 智能排泊</h4><p>照片 / 视频流识别异常违规，小模型 + 大模型复核；排泊 AI 预演人机协同，「人找箱」变「箱找人」。</p><div class="nums"><div><div class="n">7×24</div><div class="l">监测与自动告警</div></div></div></div>
+  <div class="phgrid rv">
+    <div class="ph" data-img="img/port_ducha.jpg" data-cap="督查智能体 · 自动生成《督查情况》报告（已脱敏）"><img loading="lazy" src="img/port_ducha.jpg" alt="督查报告"><div class="tcap">督查报告自动生成</div></div>
+    <div class="ph" data-img="img/port_xingcheng.jpg" data-cap="AI 行程助手 · 自然语言生成日程卡片（已脱敏）"><img loading="lazy" src="img/port_xingcheng.jpg" alt="行程助手"><div class="tcap">AI 行程助手</div></div>
+    <div class="ph" data-img="img/port_vision.jpg" data-cap="视觉分析 · 堆场监控人车识别与置信度"><img loading="lazy" src="img/port_vision.jpg" alt="视觉识别"><div class="tcap">堆场视觉识别</div></div>
+    <div class="ph" data-img="img/port_rpa.jpg" data-cap="RPA 编排 · 航线数据自动采集与填充"><img loading="lazy" src="img/port_rpa.jpg" alt="RPA编排"><div class="tcap">航线 RPA 编排</div></div>
+  </div>
+  <div class="groupt rv"><span class="gi">🌾</span>四百亿粮油集团 & 大型农业集团</div>
+  <div class="ind rv"><h4>🌾 全链路订单池 · 四维交叉对账</h4><p>民营 500 强、年营收 400 亿+。对接 200+ 电商平台与 ERP/WMS/OMS，「订单-物流-资金-票据」四维交叉验证，自动标差异触发人工复核。</p><div class="nums"><div><div class="n">200+</div><div class="l">平台归集</div></div><div><div class="n">四维</div><div class="l">交叉验证</div></div></div></div>
+  <div class="ind rv"><h4>🧾 AI 辅助费用决策</h4><p>区域费用申请自动整合业绩与利润出决策报告：达标快批、亏损提示风险。</p></div>
+  <div class="ind rv"><h4>🚚 物流调度智能体</h4><p>拼车归组、车型匹配、时效预估、成本核算多方案输出，人工审核可改可回溯。</p><div class="nums"><div><div class="n">多方案</div><div class="l">成本/运距最优</div></div></div></div>
+  <div class="ind rv"><h4>🌱 生产与人力智能体</h4><p>病虫害视觉监测主动预警；招聘初面预测准确率 85%；离职调岗访谈标准化沉淀。</p><div class="nums"><div><div class="n">85%</div><div class="l">初面预测准确率</div></div></div></div>
+  <div class="phgrid rv">
+    <div class="ph" data-img="img/grain_orderpool.jpg" data-cap="订单池看板 · 正逆向订单、仓库监控与异常趋势（已脱敏）"><img loading="lazy" src="img/grain_orderpool.jpg" alt="订单池看板"><div class="tcap">订单池对账看板</div></div>
+    <div class="ph" data-img="img/grain_feiyong.jpg" data-cap="费用决策 · 移动端申请与审批流（已脱敏）"><img loading="lazy" src="img/grain_feiyong.jpg" alt="费用审批"><div class="tcap">费用决策审批</div></div>
+    <div class="ph" data-img="img/agri_bingchong.jpg" data-cap="病虫害识别平台 · 病害识别与警报统计"><img loading="lazy" src="img/agri_bingchong.jpg" alt="病虫害识别"><div class="tcap">病虫害识别平台</div></div>
+    <div class="ph" data-img="img/agri_wuliu.jpg" data-cap="调度方案 · 路线/运距/时效/高速费成本对比"><img loading="lazy" src="img/agri_wuliu.jpg" alt="调度对比"><div class="tcap">调度方案成本对比</div></div>
+  </div>
+  <div class="groupt rv"><span class="gi">📑</span>合同风控与专业分析</div>
+  <div class="ind rv"><h4>📑 合同履约助手</h4><p>语义提取履约节点，「合同-节点-责任人」网络，临期自动预警，履约状态实时可视。</p><div class="nums"><div><div class="n">45→2 分钟</div><div class="l">关键信息提取</div></div><div><div class="n">100%</div><div class="l">临期触达</div></div><div><div class="n">-70%</div><div class="l">沟通成本</div></div></div></div>
+  <div class="ind rv"><h4>⚖️ 合同审查 + 招采预审</h4><p>风险条款分级预警 + 修改建议；招采问答 7×24、招标文件解析、投标合规检查。</p></div>
+  <div class="ind rv"><h4>🏭 HAZOP 智能分析</h4><p>化工设备安全审核：专家两个月 → AI 半小时 25 万字报告，人聚焦风险评级。</p><div class="nums"><div><div class="n">2 月→30 分钟</div><div class="l">审查周期</div></div></div></div>
+  <div class="ind rv"><h4>🧩 资源统筹 · 多智能体排产</h4><p>主智能体 + 决策专家 + 执行助手，打通 8 大业务源，秒级感知供应链突变。</p><div class="nums"><div><div class="n">+80%</div><div class="l">排程效率</div></div><div><div class="n">+90%</div><div class="l">异常响应</div></div></div></div>
+  <div class="phgrid rv">
+    <div class="ph" data-img="img/contract_lvyue.jpg" data-cap="合同履约 · 基础信息与履约计划明细（已脱敏）"><img loading="lazy" src="img/contract_lvyue.jpg" alt="履约台账"><div class="tcap">履约节点台账</div></div>
+    <div class="ph" data-img="img/contract_zhaocai.jpg" data-cap="招采预审 · 投标文件合规审查对话（已脱敏）"><img loading="lazy" src="img/contract_zhaocai.jpg" alt="招采审查"><div class="tcap">招采合规审查</div></div>
+    <div class="ph" data-img="img/contract_hazop.jpg" data-cap="HAZOP · 风险点、后果与改进建议报告（已脱敏）"><img loading="lazy" src="img/contract_hazop.jpg" alt="HAZOP报告"><div class="tcap">HAZOP 分析报告</div></div>
+    <div class="ph" data-img="img/contract_wenshu.jpg" data-cap="智能问数 · 自然语言查轮胎进货数据出图表"><img loading="lazy" src="img/contract_wenshu.jpg" alt="智能问数"><div class="tcap">智能问数 · 轮胎数据</div></div>
+  </div>
+</section>
+</div>
+
+<div class="close" id="s10" data-name="结语">
+  <div class="wrap">
+    <div class="kick" style="font-size:11px;letter-spacing:.3em;color:var(--sky);font-weight:700">NEXT STEP · 留给决策层的三个问题</div>
+    <h2 style="font-size:26px;line-height:1.45;font-weight:800;margin-top:14px">转型的第一步，不是买工具<br>是<span style="background:linear-gradient(92deg,#7FD0FF,#BBD4FF);-webkit-background-clip:text;background-clip:text;color:transparent">回答三个问题</span></h2>
+    <div class="cq rv"><div class="qn">QUESTION 01</div><h4>哪一段流程，最痛、最贵、最重复？</h4><p>单证核对？行情整理？跨板块对账？从错误代价高、规则明确、数据现成的环节选两个。</p></div>
+    <div class="cq rv"><div class="qn">QUESTION 02</div><h4>谁来为这个场景的结果负责？</h4><p>每个试点指定一名业务归口人：定标准、验结果、管更新。没有主人的流程不会活过半年。</p></div>
+    <div class="cq rv"><div class="qn">QUESTION 03</div><h4>90 天后，用什么数字证明值得继续？</h4><p>质量、效率、使用三个数，试点前写死基线与目标。达标就复制，不达标就换场景。</p></div>
+    <div class="thx rv">谢谢 · 期待与各位一起把第一个场景跑起来</div>
+  </div>
+</div>
+<footer>案例实录来源于千问办公官方公开案例库 · 行业实践为已交付项目脱敏版<br>本材料为高管交流用途 · 视频点按播放，建议 Wi-Fi 环境观看</footer>
+<div id="lb"><button class="x" aria-label="关闭">×</button><img alt=""><div class="cap"></div></div>
+<!--M2-->
+</div>
+<script>
+(function(){
+'use strict';
+/* reveal on scroll */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+/* progress + active section */
+var pbar=document.getElementById('pbar'), hdSec=document.getElementById('hdSec');
+var secs=[].slice.call(document.querySelectorAll('section[data-name],.close[data-name]'));
+var chips=[].slice.call(document.querySelectorAll('#chips a'));
+function onScroll(){
+  var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+  pbar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+  var cur=secs[0];
+  for(var i=0;i<secs.length;i++){ if(secs[i].getBoundingClientRect().top<140) cur=secs[i]; }
+  if(cur){ hdSec.textContent=cur.dataset.name||'';
+    chips.forEach(function(c){c.classList.toggle('on',c.getAttribute('href')==='#'+cur.id);});
+    var on=document.querySelector('#chips a.on');
+    if(on&&on.scrollIntoView) on.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+  }
+}
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+/* stages */
+var stageData=[
+ {t:'个人提效 · 工具层',cols:[['典型动作',['员工用 AI 写材料、做表格、查资料、翻译文档','一句话生成 PPT 初稿、会议纪要、数据图表']],['谁来主导',['员工自发使用；IT 提供工具与账号','无需流程改造']],['管理层要抓什么',['鼓励用、树标杆、收集好用法','省下的时间留在个人，没进经营报表——是必经之路但不是终点']]]},
+ {t:'流程自动化 · 流程层',cols:[['典型动作',['单证流水线：收证→核对→制单→交单','情报流水线：采集→筛选→入库→推送','定时晨报、自动对账、逾期自动催办']],['谁来主导',['业务负责人定义规则与口径','AI 按时 / 按事件自动执行','关键节点保留人工确认']],['管理层要抓什么',['先记基线：每单耗时、差错率、人数','失败必须主动报告，不许静默','收益开始可算：人力、差错、时效']]]},
+ {t:'组织智能 · 组织层',cols:[['典型动作',['协作空间：总部与一线共用上下文','知识库：老师傅经验变成可问答的资产','经营驾驶舱：指标下钻到单条异常']],['谁来主导',['公司级推进，归口人维护','数字员工进入群聊与会议','权限、审计、限额统一管控']],['管理层要抓什么',['标准与经验长在系统里，人走能力不走','决策从「月度汇报」变「实时数据」','转型成为组织能力，而非个人技能']]]}
+];
+var stagePanel=document.getElementById('stagePanel');
+function renderStage(i){
+  var d=stageData[i];
+  stagePanel.innerHTML='<h4 style="font-size:16px;color:var(--navy)">'+d.t+'</h4>'+d.cols.map(function(c){
+    return '<div class="sd-col"><h6>'+c[0]+'</h6><ul>'+c[1].map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul></div>';}).join('');
+  [].slice.call(document.querySelectorAll('#stageTabs button')).forEach(function(b,k){b.classList.toggle('on',k===i);});
+}
+[].slice.call(document.querySelectorAll('#stageTabs button')).forEach(function(b){b.addEventListener('click',function(){renderStage(+b.dataset.s);});});
+renderStage(0);
+/* biz tabs */
+[].slice.call(document.querySelectorAll('#bizTabs button')).forEach(function(b){b.addEventListener('click',function(){
+  var i=+b.dataset.b;
+  [].slice.call(document.querySelectorAll('#bizTabs button')).forEach(function(x,k){x.classList.toggle('on',k===i);});
+  [].slice.call(document.querySelectorAll('[data-bp]')).forEach(function(p,k){p.classList.toggle('on',k===i);});
+  document.querySelectorAll('[data-bp] .rv').forEach(function(el){el.classList.add('in');});
+});});
+/* media: tap poster -> play video in place */
+document.addEventListener('click',function(e){
+  var m=e.target.closest('.media');
+  if(m&&!m.classList.contains('playing')){
+    var src=m.dataset.v; if(!src)return;
+    m.classList.add('playing');
+    m.innerHTML='<video controls autoplay playsinline webkit-playsinline x5-playsinline preload="auto" src="'+src+'"></video>';
+    var v=m.querySelector('video'); v.play().catch(function(){});
+    return;
+  }
+  var ph=e.target.closest('.ph');
+  if(ph){ openLb(ph.dataset.img,ph.dataset.cap); return; }
+});
+/* lightbox for images */
+var lb=document.getElementById('lb'), lbImg=lb.querySelector('img'), lbCap=lb.querySelector('.cap');
+function openLb(src,cap){ lbImg.src=src; lbCap.textContent=cap||''; lb.classList.add('open'); document.body.style.overflow='hidden'; }
+function closeLb(){ lb.classList.remove('open'); lbImg.src=''; document.body.style.overflow=''; }
+lb.querySelector('.x').addEventListener('click',closeLb);
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();});
+})();
+</script>
+</body>
+</html>
